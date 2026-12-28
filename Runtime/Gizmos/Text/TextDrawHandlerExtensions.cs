@@ -33,6 +33,8 @@ namespace DCFApixels
         {
 #if DEBUG
             return h.Text(position, (object)text, settings);
+#else
+            return h.Text(position, (object)text, settings);
 #endif
         }
         [IN(LINE)]
